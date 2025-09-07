@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Vue Bookmark Manager",
+  "version": "1.0",
+  "description": "Manage and organize your bookmarks with folders, tags, and dark mode.",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": [
+    "bookmarks",
+    "storage"
+  ]
+}
